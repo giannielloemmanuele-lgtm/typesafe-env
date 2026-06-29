@@ -3,11 +3,11 @@
 > Zero-runtime-error environment variables for TypeScript
 
 [![npm version](https://img.shields.io/npm/v/@harmand66/typesafe-env)](https://www.npmjs.com/package/@harmand66/typesafe-env)
-[![CI](https://github.com/YOUR_USERNAME/typesafe-env/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/typesafe-env/actions/workflows/ci.yml)
+[![CI](https://github.com/giannielloemmanuele-lgtm/typesafe-env/actions/workflows/ci.yml/badge.svg)](https://github.com/giannielloemmanuele-lgtm/typesafe-env/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![npm downloads](https://img.shields.io/npm/dm/@harmand66/typesafe-env)](https://www.npmjs.com/package/@harmand66/typesafe-env)
 
-**Stop debugging missing env vars in production.** `typesafe-env` validates and types your environment variables at boot time — with zero dependencies and full TypeScript inference.
+**Stop debugging missing env vars in production.** `@harmand66/typesafe-env` validates and types your environment variables at boot time — with zero dependencies and full TypeScript inference.
 
 ## The Problem
 
@@ -20,7 +20,7 @@ const db = process.env.DATABASE_URL;     // string | undefined — not safe!
 ## The Solution
 
 ```ts
-import { createEnv } from 'typesafe-env';
+import { createEnv } from '@harmand66/typesafe-env';
 
 const env = createEnv({
   PORT:         { type: 'number',  default: 3000 },
@@ -39,11 +39,11 @@ If any required variable is missing or has the wrong type, your app **fails imme
 ## Install
 
 ```bash
-npm install typesafe-env
+npm install @harmand66/typesafe-env
 # or
-pnpm add typesafe-env
+pnpm add @harmand66/typesafe-env
 # or
-yarn add typesafe-env
+yarn add @harmand66/typesafe-env
 ```
 
 ## Usage
@@ -51,7 +51,7 @@ yarn add typesafe-env
 ### Basic
 
 ```ts
-import { createEnv } from 'typesafe-env';
+import { createEnv } from '@harmand66/typesafe-env';
 
 const env = createEnv({
   PORT:         { type: 'number',  default: 3000 },
@@ -65,7 +65,7 @@ const env = createEnv({
 
 ```ts
 // env.ts — validate once at the top of your app
-import { createEnv } from 'typesafe-env';
+import { createEnv } from '@harmand66/typesafe-env';
 
 export const env = createEnv({
   PORT:         { type: 'number', default: 3000 },
@@ -82,7 +82,7 @@ app.listen(env.PORT); // ✅ number, not string
 
 ```ts
 // lib/env.ts
-import { createEnv } from 'typesafe-env';
+import { createEnv } from '@harmand66/typesafe-env';
 
 export const env = createEnv({
   NEXT_PUBLIC_API_URL: { type: 'string', required: true },
@@ -121,14 +121,14 @@ All errors are collected and shown at once — no more fixing one at a time.
 
 ## Why not just use Zod?
 
-Zod is great, but it's a 57kb dependency with a verbose API for this specific use case. `typesafe-env` is **zero dependencies**, laser-focused on env vars, and fits in a single import.
+Zod is great, but it's a 57kb dependency with a verbose API for this specific use case. `@harmand66/typesafe-env` is **zero dependencies**, laser-focused on env vars, and fits in a single import.
 
 ## Contributing
 
 PRs and issues are welcome! Please open an issue before submitting large changes.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/typesafe-env.git
+git clone https://github.com/giannielloemmanuele-lgtm/typesafe-env.git
 cd typesafe-env
 npm install
 npm test
@@ -136,4 +136,4 @@ npm test
 
 ## License
 
-MIT © [YOUR_NAME](https://github.com/YOUR_USERNAME)
+MIT © [giannielloemmanuele-lgtm](https://github.com/giannielloemmanuele-lgtm)
