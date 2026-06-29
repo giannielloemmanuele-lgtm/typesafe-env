@@ -1,6 +1,6 @@
 {
   "name": "@harmand66/typesafe-env",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-runtime-error environment variables for TypeScript",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
