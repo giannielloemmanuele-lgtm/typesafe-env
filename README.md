@@ -2,10 +2,10 @@
 
 > Zero-runtime-error environment variables for TypeScript
 
-[![npm version](https://img.shields.io/npm/v/typesafe-env)](https://www.npmjs.com/package/typesafe-env)
+[![npm version](https://img.shields.io/npm/v/@harmand66/typesafe-env)](https://www.npmjs.com/package/@harmand66/typesafe-env)
 [![CI](https://github.com/YOUR_USERNAME/typesafe-env/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/typesafe-env/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![npm downloads](https://img.shields.io/npm/dm/typesafe-env)](https://www.npmjs.com/package/typesafe-env)
+[![npm downloads](https://img.shields.io/npm/dm/@harmand66/typesafe-env)](https://www.npmjs.com/package/@harmand66/typesafe-env)
 
 **Stop debugging missing env vars in production.** `typesafe-env` validates and types your environment variables at boot time — with zero dependencies and full TypeScript inference.
 
