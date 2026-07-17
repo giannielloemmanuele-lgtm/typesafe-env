@@ -137,3 +137,6 @@ npm test
 ## License
 
 MIT © [giannielloemmanuele-lgtm](https://github.com/giannielloemmanuele-lgtm)
+
+## A note on this project
+This was my first TypeScript project, built while learning the language from scratch. I used AI assistance throughout the development process — from writing code to debugging and publishing to npm — as part of my learning journey into web/backend development. I come from a C programming background (studied at university) and am still building my TypeScript fundamentals.
